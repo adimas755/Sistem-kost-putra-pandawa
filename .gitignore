@@ -1,0 +1,20 @@
+# Konfigurasi rahasia (kredensial database dan kunci Midtrans)
+config.php
+.env
+
+# File sementara dan cadangan
+*.bak
+*.zip
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# Bukti pengujian (besar), simpan di luar repo
+screenshots/
+
+# Unggahan pengguna (jika ada)
+uploads/
+
+# Folder salinan file perubahan, hanya untuk di-copy ke hosting
+perubahan_files/
