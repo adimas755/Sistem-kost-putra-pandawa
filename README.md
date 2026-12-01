@@ -48,10 +48,7 @@ database.sql         skema dan data awal database
 
 ## Akun Awal
 
-| Peran | Username | Password |
-|-------|----------|----------|
-| Pengelola | `admin` | `admin123` |
-
+Akun pengelola awal dibuat lewat data awal di `database.sql`. Ganti password segera setelah instalasi.
 Akun penghuni dibuat oleh pengelola melalui menu Data Penghuni. Ganti password admin sebelum dipakai di hosting.
 
 ## Pengujian
